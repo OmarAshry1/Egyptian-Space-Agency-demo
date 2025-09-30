@@ -1,0 +1,13 @@
+.card-menu-container { width: 100%; }
+.card-menu { display: block; height: auto; padding: 0; border-radius: 0.75rem; position: relative; overflow: hidden; }
+.card-menu-content { display: flex; flex-direction: column; gap: 8px; padding: 0.5rem; }
+.menu-card { border-radius: 0.6rem; padding: 12px 16px; display: flex; flex-direction: column; gap: 6px; }
+.menu-card-label { font-weight: 500; font-size: 18px; letter-spacing: -0.25px; }
+.menu-card-links { display: flex; flex-direction: column; gap: 4px; }
+.menu-card-link { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; background: transparent; border: 0; color: inherit; text-align: left; padding: 6px 0; cursor: pointer; }
+.menu-card-link:hover { opacity: .85; }
+.menu-card-link-icon { width: 16px; height: 16px; }
+
+@media (min-width: 1024px) { .card-menu-container { display: none; } }
+
+

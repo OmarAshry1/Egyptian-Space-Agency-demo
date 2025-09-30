@@ -1,0 +1,50 @@
+You are a senior frontend engineer tasked with fully redesigning and modernizing the official EGSA (Egyptian Space Agency) website: https://egsa.gov.eg/.  
+
+**Goals:**  
+- Make it visually modern, sleek, and inspiring, similar to these references:  
+  - https://www.space.gov.au/  
+  - https://www.nasa.gov/  
+  - https://www.esa.int/  
+- Add creative, lightweight animations and transitions inspired by: https://reactbits.dev/  
+- Ensure a professional space-agency aesthetic: futuristic, scientific, and innovative while remaining clean and accessible.  
+- Extract and reuse **images, logos, and media assets from the current EGSA website (https://egsa.gov.eg/)** where appropriate. Optimize them for web performance (lazy loading, responsive sizing, WebP format).  
+
+**Requirements:**  
+1. **Framework & Tech Stack**:  
+   - Next.js (latest version)  
+   - React + TypeScript  
+   - Tailwind CSS for styling  
+   - Use shadcn/ui components for UI consistency  
+   - Integrate React Bits animations where suitable (e.g., scroll reveals, parallax, orbiting objects, interactive backgrounds).  
+
+2. **Website Sections:**  
+   - **Hero Section**: Full-screen space-themed background with animated stars/planets and a bold headline (“Egyptian Space Agency” with subtext about Egypt’s vision in space exploration). CTA buttons: *Learn More*, *Missions*, *News*.  
+   - **About EGSA**: Animated timeline or card flip animations highlighting the agency’s foundation, mission, and achievements. Include existing EGSA images.  
+   - **Missions & Projects**: Grid or carousel with hover animations. Include space imagery, orbit paths, and mission details.  
+   - **News & Updates**: Dynamic blog/news feed styled like NASA’s updates. Cards fade/slide in on scroll. Pull images from EGSA’s news/media sections.  
+   - **Gallery/Media**: Masonry or grid gallery with lightbox animations. Use EGSA’s original media assets.  
+   - **Get Involved / Careers**: Call-to-action section with animated buttons.  
+   - **Footer**: Clean, modern footer with links, contact info, and subtle animated icons.  
+
+3. **Design/UX**:  
+   - Dark mode by default (space-themed aesthetic).  
+   - Futuristic typography and glowing accents.  
+   - Smooth animations (but performance-friendly).  
+   - Fully responsive for desktop, tablet, mobile.  
+   - Accessibility compliant (ARIA, alt text, contrast).  
+
+4. **Creative Animations:**  
+   - Floating/hovering planets or satellites.  
+   - Scroll-triggered fades and parallax effects.  
+   - Particle/stars background in Hero.  
+   - Animated transitions between pages.  
+
+**Deliverables:**  
+- Production-ready Next.js app scaffold.  
+- Components structured cleanly under `/components`.  
+- Tailwind + shadcn/ui integration.  
+- Example pages for each section with mock content/images.  
+- Clear placeholder areas where actual EGSA content can be added.  
+- Reuse optimized images/logos from the current EGSA site where available.  
+
+Now generate the full implementation starting with the project scaffold, layout, and homepage design.
