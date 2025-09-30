@@ -2,7 +2,7 @@ EGSA Redesign
 
 Modern redesign of the Egyptian Space Agency (EGSA) website built with Vite, React + TypeScript, Tailwind CSS, and an Express server for production serving.
 
-[!demo](attached_assets/image.png)
+(attached_assets/image.png)
 Tech Stack
 - Vite + React + TypeScript
 - Tailwind CSS
